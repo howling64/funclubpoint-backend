@@ -1,0 +1,10 @@
+# ローカルのMySQLを使う場合に、このファイルを.env.localという名前に変更してここに保存すると、.envの代わりにこっちを見るようになる
+
+PORT=8080
+NODE_ENV=development
+
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_USER=unityuser
+DB_PASS=Howling1024
+DB_NAME=hcstest
