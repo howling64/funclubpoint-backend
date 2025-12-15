@@ -18,6 +18,14 @@ app.use(cors({
 
 app.use(express.json());
 
+app.post("/api/auth/login", (req, res) => {
+  return res.json({
+    ok: true,
+    received: req.body,
+    contentType: req.headers["content-type"] || null,
+  });
+});
+
 const INSTANCE_CONNECTION_NAME = process.env.INSTANCE_CONNECTION_NAME; // "project:region:instance"
 
 const poolConfig = {
